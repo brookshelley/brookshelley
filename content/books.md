@@ -13,7 +13,6 @@ Prescient and strange. I was kinda hoping it would get weirder than it did
 
 More Leckie Radch please.
 
-
 ### Earth 7
 
 A beautiful story of love and futility and humanity.
@@ -30,13 +29,19 @@ Not quite enough of a train lady to truly love this but it was a fun old-school 
 
 Even though the details of the previous book has mostly slipped my mind, I loved this futuristic detective story.
 
+### Atlas Alone
+
 ### Forest on the Edge of Time
 
 I appreciate when you can feel the edges of someone's studies and obsessions in their fiction.
 
+### The Mountain and the Sea
+
 ### Slow Gods
 
 Major Architect series vibes, but also a cool and interesting take on autism and neurodiversity.
+
+### Shroud
 
 ### Vineland
 
@@ -49,6 +54,8 @@ It’s a pleasure to see how much this influenced so much spy media later. I hav
 ### Red Mars
 
 My least favorite KSR—the blockchain and crypto stuff aged really poorly and the constant earth-moon-earth transit felt kind of pointless.
+
+### State of the Art
 
 ### Meeting New People
 
@@ -77,6 +84,7 @@ Really enjoying these optimistic space operas.
 ### The Player of Games
 
 A closer look at what the Culture does and doesn't value, even if the individuals in it aren't always aware. 
+
 ### Children of Time
 
 Spiders!
@@ -124,7 +132,6 @@ Still love this series
 ### Blue Mars
 
 A satisfying conclusion even though the series was a bit long, generally.
-
 
 ## [microblog list](https://micro.brookshelley.com/2023/01/01/bookgoals.html)
 
