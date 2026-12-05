@@ -5,6 +5,75 @@ type: books
 ---
 ## Books
 
+### Exit Party
+
+Prescient and strange. I was kinda hoping it would get weirder than it did
+
+### Radiant Star
+
+More Leckie Radch please.
+
+
+### Earth 7
+
+A beautiful story of love and futility and humanity.
+
+### Alien Clay
+
+Was really hoping this was a "the clay is alive" situation.
+
+### Tokyo Express
+
+Not quite enough of a train lady to truly love this but it was a fun old-school detective procedural. 
+
+### After Atlas
+
+Even though the details of the previous book has mostly slipped my mind, I loved this futuristic detective story.
+
+### Forest on the Edge of Time
+
+I appreciate when you can feel the edges of someone's studies and obsessions in their fiction.
+
+### Slow Gods
+
+Major Architect series vibes, but also a cool and interesting take on autism and neurodiversity.
+
+### Vineland
+
+Messy in the usual Pynchon way, but the jokes were easier to parse than Gravity’s Rainbow. 
+
+### The Honorable Schoolboy
+
+It’s a pleasure to see how much this influenced so much spy media later. I haven’t read or seen too much media in British-run Hong Kong in the 70s, so that was a neat thing to dive into as well. Interesting that some of the same proxy war stuff is still being fought between the UK, US, Russia, and China.
+
+### Red Mars
+
+My least favorite KSR—the blockchain and crypto stuff aged really poorly and the constant earth-moon-earth transit felt kind of pointless.
+
+### Meeting New People
+
+A wonderfully mean and fun book about being older and making pals.
+
+### Left Hand of Darkness
+
+Solidly strange re-read.
+
+### City of Illusions
+
+Early Hainish-cycle books are kinda wacky.
+
+### A Gathering of Shadows
+
+Another one
+
+### A Darker Shade of Magic
+
+Re-reading the series to get to the fourth book.
+
+### Children of Ruin
+
+Really enjoying these optimistic space operas. 
+
 ### The Player of Games
 
 A closer look at what the Culture does and doesn't value, even if the individuals in it aren't always aware. 
